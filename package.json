@@ -1,0 +1,34 @@
+{
+  "name": "medqr-ai",
+  "version": "2.0.0",
+  "description": "MedQR AI 2.0 — Tibbiyot talabalari uchun ikki rejimli (Virtual Bemor + AI Yordamchi) tibbiy AI platformasi (Med-Akson jamoasi)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/run-tests.mjs && node --test tests/request-management.test.mjs tests/storage.test.mjs tests/voice.mjs tests/voice-relay.test.mjs",
+    "verify:gemini": "node tests/live-gemini.mjs",
+    "verify:voice": "node tests/live-gemini.mjs --audio"
+  },
+  "keywords": [
+    "medqr-ai",
+    "medical-simulation",
+    "virtual-patient",
+    "medical-ai-assistant",
+    "clinical-evaluation",
+    "med-akson",
+    "gemini",
+    "uzbek",
+    "trilingual"
+  ],
+  "author": "Med-Akson jamoasi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "private": true,
+  "dependencies": {
+    "ws": "file:vendor/ws"
+  }
+}

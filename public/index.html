@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedQR AI 2.0 — Tibbiy AI Platformasi</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/medqr-logo.svg" />
+  <meta name="theme-color" content="#f5f8fb" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/workspace.css" />
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="0" height="0"><defs>
+<symbol id="icon-assistant" viewBox="0 0 24 24"><path d="M6 6.5h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7l-4.5 3v-3H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z"/><path d="M8 12h2l1.4-2.6 1.7 5.2 1.3-2.6H16"/></symbol>
+<symbol id="icon-patient" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0M8.8 15.7l3.2 3.2 3.1-3.2"/></symbol>
+<symbol id="icon-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.6 10.8v.7a6.4 6.4 0 0 0 12.8 0v-.7M12 18.2v3.3m-3.2 0h6.4"/></symbol>
+<symbol id="icon-muted" viewBox="0 0 24 24"><path d="M9.5 6.4V5.5a2.5 2.5 0 0 1 5 0v5.8M9.5 10.3v1.1a2.5 2.5 0 0 0 3.6 2.2M5.5 10v1.3A6.5 6.5 0 0 0 16.8 16M18.5 11v.3q0 1.4-.5 2.4M12 18v3m-3 0h6M3 3l18 18"/></symbol>
+<symbol id="icon-voice" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4"/></symbol>
+<symbol id="icon-send" viewBox="0 0 24 24"><path d="M12 19V5m-6.2 6.2L12 5l6.2 6.2"/></symbol>
+<symbol id="icon-playback" viewBox="0 0 24 24"><path d="m10.8 5.2-5 4.3H3.2v5h2.6l5 4.3zM14.2 9a4.4 4.4 0 0 1 0 6m2.9-8.7a8.2 8.2 0 0 1 0 11.4"/></symbol>
+<symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="3.2"/></symbol>
+<symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+<symbol id="icon-stop" viewBox="0 0 24 24"><rect x="5.5" y="5.5" width="13" height="13" rx="2.5" fill="currentColor" stroke="none"/></symbol>
+<symbol id="icon-new" viewBox="0 0 24 24"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M10 14l.7-3.3L17.8 3.6a1.8 1.8 0 0 1 2.6 2.6l-7.1 7.1L10 14Z"/></symbol>
+<symbol id="icon-history" viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 1.2 6.8M3 4.8v5.5h5.5M12 7.2v5l3.1 1.8"/></symbol>
+<symbol id="icon-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.2 10h17.6M3.2 14h17.6"/></symbol>
+<symbol id="icon-settings" viewBox="0 0 24 24"><path d="M3 7h9m4 0h5M3 17h4m4 0h10"/><circle cx="14" cy="7" r="2.3"/><circle cx="9" cy="17" r="2.3"/></symbol>
+<symbol id="icon-connection" viewBox="0 0 24 24"><path d="M3 8.5a14.7 14.7 0 0 1 18 0m-15 3a9.8 9.8 0 0 1 12 0m-9.2 3a5.4 5.4 0 0 1 6.4 0"/><circle cx="12" cy="18.1" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="icon-switch" viewBox="0 0 24 24"><path d="M4 7h15m-4-4 4 4-4 4M20 17H5m4-4-4 4 4 4"/></symbol>
+<symbol id="icon-exit" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m-1-8h12m-4.3-4.3L21 12l-4.3 4.3"/></symbol>
+<symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+<symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="icon-message" viewBox="0 0 24 24"><path d="M6 4.5h12a2.5 2.5 0 0 1 2.5 2.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 3v-3.3A2.5 2.5 0 0 1 3.5 15V7A2.5 2.5 0 0 1 6 4.5Z"/></symbol>
+<symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13m-6 3v7m3-7v7"/></symbol>
+<symbol id="icon-score" viewBox="0 0 24 24"><path d="M5 20V11m7 9V6m7 14V3"/></symbol>
+<symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="icon-stethoscope" viewBox="0 0 24 24"><path d="M5 3H3v6a5.5 5.5 0 0 0 11 0V3h-2M8.5 14.5v1a5 5 0 0 0 10 0V12"/><circle cx="18.5" cy="9.5" r="2.4"/></symbol>
+<symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="icon-panel" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M9 5v14"/></symbol>
+<symbol id="icon-loading" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-8.5-8.5"/></symbol>
+</defs></svg>
+
+  <!-- ================= YUQORI NAVBAR (BARCHA REJIMLARDA) ================= -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <button id="btnBrandHome" class="brand brand-btn" type="button" aria-label="MedQR AI 2.0">
+        <img src="/assets/icons/medqr-logo.svg" alt="MedQR AI" class="brand-logo" />
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <span class="brand-name">MedQR AI</span>
+            <span class="version-badge">2.0</span>
+          </div>
+          <span id="navModeSubtitle" class="brand-sub">Med-Akson • Tibbiy AI Platformasi</span>
+        </div>
+      </button>
+      <span id="currentModePill" class="mode-pill hidden"></span>
+    </div>
+
+    <div class="navbar-actions">
+      <span class="connection-indicator" role="status"><span class="connection-light" aria-hidden="true"></span><span id="connectionLabel">Ulanish tekshirilmoqda</span></span>
+      <!-- Bayroq ikonlari va silliq animatsiyali 3 tilli tanlagich -->
+      <div class="lang-switcher" role="group" aria-label="Til tanlash">
+        <div id="langSlider" class="lang-slider" aria-hidden="true"></div>
+        <button class="lang-btn active" type="button" data-lang="uz" title="O‘zbek tili">
+          <svg class="flag-icon" viewBox="0 0 24 16" aria-hidden="true">
+            <rect width="24" height="5.33" y="0" fill="#0099B5"/>
+            <rect width="24" height="0.8" y="5.1" fill="#CE1126"/>
+            <rect width="24" height="5.33" y="5.33" fill="#FFFFFF"/>
+            <rect width="24" height="0.8" y="10.2" fill="#CE1126"/>
+            <rect width="24" height="5.34" y="10.66" fill="#1EB53A"/>
+            <circle cx="4.2" cy="2.6" r="1.4" fill="#FFFFFF"/>
+            <circle cx="4.7" cy="2.6" r="1.1" fill="#0099B5"/>
+          </svg>
+          <span>UZ</span>
+        </button>
+        <button class="lang-btn" type="button" data-lang="ru" title="Русский язык">
+          <svg class="flag-icon" viewBox="0 0 24 16" aria-hidden="true">
+            <rect width="24" height="5.33" y="0" fill="#FFFFFF"/>
+            <rect width="24" height="5.33" y="5.33" fill="#0039A6"/>
+            <rect width="24" height="5.34" y="10.66" fill="#D52B1E"/>
+          </svg>
+          <span>RU</span>
+        </button>
+        <button class="lang-btn" type="button" data-lang="en" title="English">
+          <svg class="flag-icon" viewBox="0 0 24 16" aria-hidden="true">
+            <rect width="24" height="16" fill="#012169"/>
+            <path d="M0 0 L24 16 M24 0 L0 16" stroke="#FFFFFF" stroke-width="2.6"/>
+            <path d="M0 0 L24 16 M24 0 L0 16" stroke="#C8102E" stroke-width="1.3"/>
+            <path d="M12 0 V16 M0 8 H24" stroke="#FFFFFF" stroke-width="4.2"/>
+            <path d="M12 0 V16 M0 8 H24" stroke="#C8102E" stroke-width="2.4"/>
+          </svg>
+          <span>EN</span>
+        </button>
+      </div>
+
+      <button id="btnSettings" type="button" class="tool-button " data-ui-tip="settings" title="Sozlamalar" aria-label="Sozlamalar" popovertarget="displaySettings"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-settings"/></svg></button>
+      <button id="btnSwitchMode" class="btn btn-outline nav-icon hidden" data-ui-tip="switch" title="Rejimni almashtirish" type="button">
+        <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-switch"/></svg>
+        <span id="btnSwitchModeLabel">Rejimni almashtirish</span>
+      </button>
+
+      <button id="btnExitMain" class="btn btn-ghost nav-icon" data-ui-tip="exit" title="Chiqish" type="button">
+        <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-exit"/></svg>
+        <span data-i18n="nav_exit">Chiqish</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Global xabarnoma banneri -->
+  <div id="globalAlert" class="global-alert hidden" role="alert">
+    <span id="globalAlertText"></span>
+    <button id="btnCloseAlert" class="alert-close" type="button" aria-label="Close">&times;</button>
+  </div>
+
+  <!-- ================= 0. BOSHLANG'ICH OYNA — IKKITA AI REJIMI ================= -->
+  <main id="viewLanding" class="view-section landing-view active-view">
+    <div class="landing-container">
+      <div class="landing-hero">
+        <h1 data-i18n="landing_title">Tibbiy AI rejimini tanlang</h1>
+        <p class="landing-subtitle" data-i18n="landing_subtitle">
+          Klinik amaliyot uchun Virtual Bemor simulyatsiyasi yoki tibbiy fanlarni chuqur o‘rganish uchun AI Yordamchi.
+        </p>
+      </div>
+
+      <div class="mode-cards-grid">
+        <!-- 1-REJIM: MEDQR VIRTUAL BEMOR -->
+        <article class="mode-card mode-card-vp" id="cardSelectVP" tabindex="0" role="button">
+          <div class="mode-art art-vp" aria-hidden="true"><img src="/assets/icons/patient-mode.svg" width="188" height="110" alt="" /></div>
+          <h2 data-i18n="mode1_title">MedQR Virtual Bemor</h2>
+          <p class="mode-desc" data-i18n="mode1_desc">
+            Tibbiy bilimlaringizni haqiqiy klinik vaziyatlarda sinab ko'ring. Virtual bemorlar bilan suhbatlashing, anamnez yig'ing, tekshiruvlar belgilang va klinik fikrlashingizni rivojlantiring.
+          </p>
+          <div class="mode-chips">
+            <span class="chip" data-i18n="mode1_chip1">7 kategoriya • 35 holat</span>
+            <span class="chip" data-i18n="mode1_chip2">10 ta klinik tekshiruv</span>
+            <span class="chip" data-i18n="mode1_chip3">100 ballik baholash</span>
+          </div>
+          <div class="mode-cta">
+            <span data-i18n="mode1_cta">Virtual Bemor bilan boshlash</span>
+            <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-arrow"/></svg>
+          </div>
+        </article>
+
+        <!-- 2-REJIM: MEDQR AI YORDAMCHI -->
+        <article class="mode-card mode-card-ai" id="cardSelectAI" tabindex="0" role="button">
+          <div class="mode-art art-ai" aria-hidden="true"><img src="/assets/icons/assistant-mode.svg" width="188" height="110" alt="" /></div>
+          <h2 data-i18n="mode2_title">MedQR AI Yordamchi</h2>
+          <p class="mode-desc" data-i18n="mode2_desc">
+            Tibbiyotga oid savollaringizga javob beradigan, murakkab mavzularni sodda tushuntiradigan va o'qishingizda yordam beradigan aqlli tibbiy yordamchi.
+          </p>
+          <div class="mode-chips">
+            <span class="chip" data-i18n="mode2_chip1">15+ tibbiy fanlar</span>
+            <span class="chip" data-i18n="mode2_chip2">Mustaqil chat tarixi</span>
+            <span class="chip" data-i18n="mode2_chip3">UZ • RU • EN</span>
+          </div>
+          <div class="mode-cta mode-cta-emerald">
+            <span data-i18n="mode2_cta">AI Yordamchini ochish</span>
+            <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-arrow"/></svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= 1-REJIM: MEDQR VIRTUAL BEMOR ================= -->
+  <main id="viewVirtualPatient" class="view-section vp-workspace hidden" data-phase="idle">
+    <!-- Chap ustun: Bemor kartasi, Random/Manual tanlash, 10 ta tekshiruv -->
+    <aside id="patientSidebar" class="sidebar-left">
+      <section class="card patient-card">
+        <div class="card-header">
+          <div class="card-header-left">
+            <svg class="card-ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+            <h2 data-i18n="vp_patient_card">Virtual bemor</h2>
+          </div>
+          <button id="btnVpHistory" class="btn-mini" type="button" title="Tarix">
+            <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-history"/></svg>
+            <span data-i18n="vp_history">Tarix</span>
+          </button>
+          <button id="btnClosePatient" type="button" class="tool-button mobile-patient-close" data-ui-tip="close" title="Yopish" aria-label="Yopish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-close"/></svg></button>
+        </div>
+
+        <!-- Random & Manual tugmalari -->
+        <div class="vp-mode-controls">
+          <button id="btnVpRandom" class="btn btn-primary btn-sm" type="button">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            <span data-i18n="vp_random">Random Mode</span>
+          </button>
+          <button id="btnVpManual" class="btn btn-outline btn-sm" type="button">
+            <svg class="ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span data-i18n="vp_manual">Manual Mode</span>
+          </button>
+        </div>
+
+        <div class="patient-identity">
+          <img id="patientAvatar" src="/assets/patient/patient-male.svg" alt="Patient" class="patient-avatar" />
+          <div class="patient-meta">
+            <h3 id="patientName">—</h3>
+            <p id="patientDemographics" class="muted-text">—</p>
+            <div class="badge-row">
+              <span id="patientCategory" class="badge badge-blue">—</span>
+              <span id="patientDifficulty" class="badge badge-light">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-brief">
+          <div class="brief-block">
+            <span class="brief-label" data-i18n="vp_vitals">Dastlabki ko‘rsatkichlar</span>
+            <p id="caseVitals" class="brief-value vitals-text">—</p>
+          </div>
+        </div>
+
+        <!-- Laborator va instrumental tekshiruvlar (10 tur) -->
+        <div class="exams-section">
+          <div class="section-mini-head">
+            <span class="brief-label" data-i18n="vp_exams_title">Tekshiruvlar belgilash (10)</span>
+          </div>
+          <div id="examButtonsGrid" class="exams-grid"></div>
+        </div>
+
+        <div class="simulation-notice" data-i18n="vp_sim_notice">
+          Ta’limiy klinik simulyatsiya. Barcha natijalar o‘quv maqsadida yaratiladi.
+        </div>
+      </section>
+    </aside>
+
+    <!-- Markaziy ustun: Klinik suhbat + Tekshiruv natijalari -->
+    <section class="chat-panel card">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <button id="btnTogglePatientMobile" type="button" class="tool-button mobile-patient-toggle" data-ui-tip="patientInfo" title="Bemor kartasi" aria-label="Bemor kartasi" aria-controls="patientSidebar" aria-expanded="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-panel"/></svg></button>
+          <span class="chat-mark patient-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none">
+            <path d="M5 39c.8-9 7-13 15-13s14.3 4 15 13" fill="#6c9bc4"/>
+            <path d="M16 24.5h8v3l-4 4-4-4z" fill="#adcee7"/>
+            <path d="M10.5 15c0-7 3.8-11 9.5-11s9.5 4 9.5 11v4c0 6-4.1 10-9.5 10s-9.5-4.1-9.5-10z" fill="#e1eff8" stroke="#5385a7"/>
+            <path class="hair-standard" d="M10.5 17C7.8 10 10 2.6 18 2c9-1.8 14.1 4.8 11.1 14.5l-1.7-4.8c-3.7 0-6.2-2.2-8-4-2 3.4-4.4 5.3-7.1 6.2Z" fill="#375c7e"/>
+            <path class="hair-alternate" d="M10.7 15.5C7.8 20 10.2 24 7.6 28.5c-4.3-7.1-.6-12.8.2-18C9.3 3.5 15.5 1.7 20 2c7-1.4 12.5 3 13 10l-.1 7.4 1 7.7c-4.4-2-5.8-5.5-5.7-11.9-1.6-3.9-5-5-8.2-8.2-1.2 4.4-5.8 7.2-9.3 8.5Z" fill="#456678"/>
+            <g stroke="#42647e" stroke-linecap="round" stroke-width="1.7"><path d="M14.8 17h1m8.2 0h1"/></g>
+            <ellipse class="patient-mouth" cx="20" cy="23.2" rx="2.5" ry="1.2" fill="#4f7289"/>
+          </svg></span>
+          <div>
+            <div class="chat-title" id="vpChatTitle">Klinik qabul suhbati</div>
+            <div class="chat-subtitle" id="vpChatSubtitle">Anamnez yig‘ing, tekshiruv belgilang va tashxis qo‘ying</div>
+            <div class="activity-strip"><span class="activity-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="vpActivity" class="activity-label" role="status" aria-live="polite"></span></div>
+          </div>
+        </div>
+
+        <div class="chat-header-right">
+          <div id="vpThinking" class="thinking-indicator hidden" aria-live="polite">
+            <span data-i18n="vp_thinking">Bemor o‘ylamoqda</span>
+            <span class="thinking-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          </div>
+
+          <button id="btnToggleEvalMobile" class="btn btn-outline btn-sm mobile-only" type="button">
+            <span data-i18n="vp_eval_short">Baholash</span> (<span id="mobileScoreBadge">0</span>)
+          </button>
+
+          <button id="btnVpFinish" class="btn btn-emerald btn-sm" type="button">
+            <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-check"/></svg>
+            <span data-i18n="vp_finish">Yakunlash</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="vpMessages" class="chat-messages" aria-live="polite"></div>
+
+      <!-- Yakuniy tashxis kiritish + Xabar yozish -->
+      <div class="vp-diagnosis-bar">
+        <input data-ui-label="diagnosis" id="vpDiagnosisInput" type="text" maxlength="250" data-i18n-placeholder="vp_diag_placeholder" placeholder="Yakuniy yoki differensial tashxisingizni yozing (ixtiyoriy)..." />
+      </div>
+
+      <form id="vpChatForm" class="chat-input-area" autocomplete="off">
+        <div class="composer-shell">
+          <textarea data-ui-label="patientQuestion" id="vpMessageInput" rows="1" maxlength="2500" data-i18n-placeholder="vp_input_placeholder" placeholder="Bemorga savol…"></textarea>
+          <div class="composer-tools"><button id="btnVpVoice" type="button" class="tool-button voice-toggle" data-ui-tip="voice" title="Ovozli suhbat" aria-label="Ovozli suhbat" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-voice"/></svg></button>
+            <button id="btnVpMic" type="button" class="tool-button mic-toggle" data-ui-tip="mic" title="Ovozdan matnga" aria-label="Ovozdan matnga" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-mic"/></svg></button>
+            <button id="btnVpMute" type="button" class="tool-button mute-toggle hidden" data-ui-tip="mute" title="Mikrofonni o‘chirish" aria-label="Mikrofonni o‘chirish" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-muted"/></svg></button>
+            <button id="btnVpPause" type="button" class="tool-button pause-toggle hidden" data-ui-tip="pause" title="Ovozni pauza qilish" aria-label="Ovozni pauza qilish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pause"/></svg></button>
+            <button id="btnVpStop" type="button" class="tool-button stop-toggle hidden" data-ui-tip="stop" title="To‘xtatish" aria-label="To‘xtatish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-stop"/></svg></button>
+            <button id="btnVpSend" class="tool-button send-action" type="submit" data-ui-tip="send" title="Yuborish" aria-label="Yuborish"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-send"/></svg></button></div>
+        </div>
+        <div class="input-footer"><span class="input-hint" data-i18n="input_hint">Enter — yuborish • Shift+Enter — yangi qator</span><span id="vpCharCounter" class="char-counter">0 / 2500</span></div>
+      </form>
+    </section>
+
+    <!-- O'ng ustun: Yashil dumaloq indikatorli klinik baholash paneli -->
+    <aside id="evaluatorPanel" class="sidebar-right">
+      <section class="card eval-card">
+        <div class="card-header eval-header-row">
+          <div class="card-header-left">
+            <svg class="card-ui-icon card-ui-icon-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <h2 data-i18n="vp_eval_title">Klinik baholash</h2>
+          </div>
+          <button id="btnCloseEvalMobile" class="btn-icon mobile-only" type="button">&times;</button>
+        </div>
+
+        <!-- YASHIL RANGLI DUMALOQ INDIKATOR -->
+        <div class="score-overview score-overview-green">
+          <div class="green-ring-wrap">
+            <svg class="green-ring-svg" viewBox="0 0 80 80">
+              <circle class="ring-bg" cx="40" cy="40" r="34"/>
+              <circle id="scoreRingProgress" class="ring-fg" cx="40" cy="40" r="34" stroke-dasharray="213.6" stroke-dashoffset="213.6"/>
+            </svg>
+            <div class="green-ring-center">
+              <span id="totalScoreValue" class="score-number-green">0</span>
+              <span class="score-max">/100</span>
+            </div>
+          </div>
+          <div class="score-status-text">
+            <span id="scoreLevelLabel" class="score-level" data-i18n="score_not_started">Boshlanmagan</span>
+            <span id="evalStatusBadge" class="eval-sync-text" data-i18n="score_waiting">Kutilmoqda</span>
+            <span class="no-spelling-pill" data-i18n="no_spelling_badge">Imlo baholanmaydi</span>
+          </div>
+        </div>
+
+        <div id="safetyAlertBox" class="safety-alert hidden" role="alert">
+          <svg class="safety-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong data-i18n="safety_alert_title">Klinik xavfsizlik ogohlantirishi</strong>
+            <p id="safetyAlertText"></p>
+          </div>
+        </div>
+
+        <div class="criteria-list">
+          <div class="criterion-item">
+            <div class="criterion-head"><span data-i18n="crit_medical">Tibbiy to‘g‘rilik</span><strong><span id="scoreTibbiy">0</span> / 25</strong></div>
+            <div class="progress-track"><div id="barTibbiy" class="progress-fill progress-fill-green" style="width:0%"></div></div>
+          </div>
+          <div class="criterion-item">
+            <div class="criterion-head"><span data-i18n="crit_relevance">Savolning o‘rinliligi</span><strong><span id="scoreSavol">0</span> / 20</strong></div>
+            <div class="progress-track"><div id="barSavol" class="progress-fill progress-fill-green" style="width:0%"></div></div>
+          </div>
+          <div class="criterion-item">
+            <div class="criterion-head"><span data-i18n="crit_reasoning">Klinik fikrlash</span><strong><span id="scoreFikrlash">0</span> / 25</strong></div>
+            <div class="progress-track"><div id="barFikrlash" class="progress-fill progress-fill-green" style="width:0%"></div></div>
+          </div>
+          <div class="criterion-item">
+            <div class="criterion-head"><span data-i18n="crit_comm">Muloqot madaniyati</span><strong><span id="scoreMuloqot">0</span> / 15</strong></div>
+            <div class="progress-track"><div id="barMuloqot" class="progress-fill progress-fill-green" style="width:0%"></div></div>
+          </div>
+          <div class="criterion-item">
+            <div class="criterion-head"><span data-i18n="crit_info">Muhim ma’lumotlar</span><strong><span id="scoreMalumot">0</span> / 15</strong></div>
+            <div class="progress-track"><div id="barMalumot" class="progress-fill progress-fill-green" style="width:0%"></div></div>
+          </div>
+        </div>
+
+        <div class="eval-feedback-box">
+          <span class="brief-label" data-i18n="eval_last_comment">Oxirgi tahlil</span>
+          <p id="evalLastComment">—</p>
+        </div>
+
+        <div id="liveCorrectSection" class="eval-mini-list hidden">
+          <span class="brief-label text-success" data-i18n="eval_correct">To‘g‘ri bajarilgan vazifalar</span>
+          <ul id="liveCorrectList"></ul>
+        </div>
+        <div id="liveMissedSection" class="eval-mini-list hidden">
+          <span class="brief-label text-warning" data-i18n="eval_missed">O‘tkazib yuborilgan bosqichlar</span>
+          <ul id="liveMissedList"></ul>
+        </div>
+        <div id="liveErrorsSection" class="eval-mini-list hidden">
+          <span class="brief-label text-danger" data-i18n="eval_errors">Xatolar</span>
+          <ul id="liveErrorsList"></ul>
+        </div>
+        <div id="liveRecsSection" class="eval-mini-list hidden">
+          <span class="brief-label text-primary" data-i18n="eval_recs">Tavsiyalar</span>
+          <ul id="liveRecsList"></ul>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- ================= 2-REJIM: MEDQR AI YORDAMCHI (ODDIY ZAMONAVIY CHAT) ================= -->
+  <main id="viewAiAssistant" class="view-section ai-workspace hidden" data-phase="idle">
+    <!-- Suhbatlar tarixi paneli -->
+    <aside id="aiHistorySidebar" class="ai-sidebar card">
+      <div class="ai-sidebar-head">
+        <button id="btnCloseAiSidebar" type="button" class="tool-button history-close" data-ui-tip="close" title="Yopish" aria-label="Yopish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-close"/></svg></button>
+        <button id="btnAiNewChat" class="btn btn-emerald btn-full" type="button">
+          <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-new"/></svg>
+          <span data-i18n="ai_new_chat">Yangi chat</span>
+        </button>
+      </div>
+      <div class="ai-sidebar-label"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-history"/></svg><span data-i18n="ai_history_title">Suhbatlar tarixi</span></div>
+      <div id="aiConvList" class="ai-conv-list"></div>
+    </aside>
+
+    <!-- Asosiy AI Yordamchi chat oynasi -->
+    <section class="ai-chat-panel card">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <button id="btnToggleAiHistory" class="tool-button history-toggle" data-ui-tip="history" title="Suhbatlar tarixi" aria-controls="aiHistorySidebar" type="button">
+            <svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-panel"/></svg>
+          </button>
+          <span class="chat-mark assistant-mark" aria-hidden="true"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-assistant"/></svg></span>
+          <div>
+            <div class="chat-title" id="aiChatTitle">MedQR AI Yordamchi</div>
+            <div class="chat-subtitle" data-i18n="ai_chat_sub">Tibbiy mavzular bo‘yicha savol-javob</div>
+            <div class="activity-strip"><span class="activity-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="aiActivity" class="activity-label" role="status" aria-live="polite"></span></div>
+          </div>
+        </div>
+
+        <div id="aiThinking" class="thinking-indicator thinking-emerald hidden" aria-live="polite">
+          <span data-i18n="ai_typing">AI yozmoqda</span>
+          <span class="thinking-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        </div>
+      </div>
+
+      <div class="assistant-transcript">
+        <div id="aiMessages" class="chat-messages ai-messages" aria-live="polite"></div>
+        <div class="empty-transcript" aria-hidden="true"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-assistant"/></svg><span data-ui="emptyPrompt">Qaysi tibbiy mavzuni o‘rganamiz?</span></div>
+      </div>
+
+      <form id="aiChatForm" class="chat-input-area" autocomplete="off">
+        <div class="composer-shell">
+          <textarea data-ui-label="question" id="aiMessageInput" rows="1" maxlength="2500" data-i18n-placeholder="ai_input_placeholder" placeholder="Savolingizni yozing…"></textarea>
+          <div class="composer-tools"><button id="btnAiVoice" type="button" class="tool-button voice-toggle" data-ui-tip="voice" title="Ovozli suhbat" aria-label="Ovozli suhbat" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-voice"/></svg></button>
+            <button id="btnAiMic" type="button" class="tool-button mic-toggle" data-ui-tip="mic" title="Ovozdan matnga" aria-label="Ovozdan matnga" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-mic"/></svg></button>
+            <button id="btnAiMute" type="button" class="tool-button mute-toggle hidden" data-ui-tip="mute" title="Mikrofonni o‘chirish" aria-label="Mikrofonni o‘chirish" aria-pressed="false"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-muted"/></svg></button>
+            <button id="btnAiPause" type="button" class="tool-button pause-toggle hidden" data-ui-tip="pause" title="Ovozni pauza qilish" aria-label="Ovozni pauza qilish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-pause"/></svg></button>
+            <button id="btnAiStop" type="button" class="tool-button stop-toggle hidden" data-ui-tip="stop" title="To‘xtatish" aria-label="To‘xtatish" ><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-stop"/></svg></button>
+            <button id="btnAiSend" class="tool-button send-action" type="submit" data-ui-tip="send" title="Yuborish" aria-label="Yuborish"><svg class="glyph " aria-hidden="true" viewBox="0 0 24 24"><use href="#icon-send"/></svg></button></div>
+        </div>
+        <div class="input-footer"><span class="input-hint" data-i18n="ai_disclaimer_short">Ta’limiy maqsadda • Favqulodda holatda 103 ga murojaat qiling</span><span id="aiCharCounter" class="char-counter">0 / 2500</span></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= SLIDE-OVER PANELLAR (MANUAL KATALOG / TARIX / YAKUNIY HISOBOT) ================= -->
+  <div id="drawerOverlay" aria-labelledby="drawerTitle" class="drawer-overlay hidden" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 id="drawerTitle">—</h2>
+        <button id="btnCloseDrawer" class="btn-icon" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="drawerBody" class="drawer-body"></div>
+    </div>
+  </div>
+
+  <section id="displaySettings" class="display-settings" popover="auto" aria-labelledby="settingsTitle">
+    <h2 id="settingsTitle" data-ui="settings">Sozlamalar</h2>
+    <label class="preference-field"><span data-ui="textSize">Xabar matni</span>
+      <select id="readSize"><option value="standard" data-ui="standard">Oddiy</option><option value="large" data-ui="large">Kattaroq</option></select>
+    </label>
+    <label class="preference-field motion-pref"><span data-ui="motion">Animatsiyalarni kamaytirish</span><input type="checkbox" id="reduceMotion"/></label>
+  </section>
+  <script type="module" src="/display.js"></script>
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

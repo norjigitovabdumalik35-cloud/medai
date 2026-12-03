@@ -1,0 +1,144 @@
+{
+  "results": [
+    {
+      "label": "Assistant entry point",
+      "ok": true,
+      "ms": 184
+    },
+    {
+      "label": "100 distinct messages through chat composer",
+      "ok": true,
+      "ms": 7018
+    },
+    {
+      "label": "Long Markdown response formats securely",
+      "ok": true,
+      "ms": 73
+    },
+    {
+      "label": "Rapid duplicate submits cost one upstream request",
+      "ok": true,
+      "ms": 103
+    },
+    {
+      "label": "Cancel in-flight response then submit independent question",
+      "ok": true,
+      "ms": 186
+    },
+    {
+      "label": "Switch conversations and load older messages",
+      "ok": true,
+      "ms": 216
+    },
+    {
+      "label": "Clinical simulation from case selection to final report",
+      "ok": true,
+      "ms": 470
+    },
+    {
+      "label": "Parallel isolated users and ownership enforcement",
+      "ok": true,
+      "ms": 79
+    },
+    {
+      "label": "Mobile layout, animated controls and reduced motion",
+      "ok": true,
+      "ms": 2231
+    },
+    {
+      "label": "Real Chromium microphone capture and release on synthetic device",
+      "ok": true,
+      "ms": 451
+    },
+    {
+      "label": "No browser JS errors or external requests",
+      "ok": true,
+      "ms": 0
+    }
+  ],
+  "measurements": {
+    "hundred": {
+      "wallMs": 6996,
+      "providerCalls": 100,
+      "chatHTTP": 100,
+      "serverAndHarnessCpuMs": 1250,
+      "rssBefore": 63864832,
+      "rssAfter": 68571136,
+      "before": {
+        "heap": 883800,
+        "nodes": 1255,
+        "taskSeconds": 0.344244,
+        "layouts": 14
+      },
+      "after": {
+        "heap": 1037880,
+        "nodes": 1663,
+        "taskSeconds": 2.916108,
+        "layouts": 902
+      },
+      "maxSampledRows": 33,
+      "p50HeaderMs": 3.57,
+      "p95HeaderMs": 5.76,
+      "p95ResponseMs": 53.24
+    },
+    "longResponse": {
+      "tables": 1,
+      "code": 1,
+      "math": 3,
+      "text": 7356
+    },
+    "historyOlderControl": true,
+    "peakConcurrentFixture": 5,
+    "mobile": {
+      "width": 390,
+      "content": 390,
+      "buttons": [
+        {
+          "id": "btnAiVoice",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "btnAiMic",
+          "w": 44,
+          "h": 44
+        },
+        {
+          "id": "btnAiSend",
+          "w": 44,
+          "h": 44
+        }
+      ],
+      "w": 44,
+      "h": 44,
+      "indicatorAnimation": "reply-motion"
+    },
+    "headlessFrameIntervalsMs": {
+      "p50": 16.7,
+      "p95": 16.8,
+      "samples": 31
+    },
+    "capture": {
+      "attempts": 10,
+      "medianToOpenMs": 12.4,
+      "p95ToOpenMs": 330.1,
+      "allTracksEnded": true
+    },
+    "browser": "Chrome/158.0.8127.89",
+    "node": "v26.13.1",
+    "provider": {
+      "calls": 114,
+      "aborted": 1,
+      "operations": {
+        "assistant_chat": 113,
+        "patient_chat": 1,
+        "evaluate_turn": 1,
+        "exam_physical": 1,
+        "final_report": 1
+      },
+      "peakConcurrent": 5
+    },
+    "consoleErrors": [],
+    "browserLogErrors": []
+  }
+}

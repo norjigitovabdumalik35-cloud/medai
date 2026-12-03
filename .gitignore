@@ -1,0 +1,27 @@
+# Maxfiy konfiguratsiya fayllari (HECH QACHON GitHub'ga yuklamang!)
+.env
+.env.local
+.env.*.local
+.env.txt
+
+# Lokal ma'lumotlar bazasi fayllari
+/data/
+*.sqlite
+*.db
+
+# Node.js paketlari va loglar
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Operatsion tizim va muharrir fayllari
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+.env.*
+!.env.example

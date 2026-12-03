@@ -1,0 +1,962 @@
+[
+  {
+    "id": "cardio-acs",
+    "categoryId": "cardio",
+    "diseaseNames": {
+      "uz": "O‘tkir koronar sindrom",
+      "ru": "Острый коронарный синдром",
+      "en": "Acute coronary syndrome"
+    },
+    "title": {
+      "uz": "Ko‘krakda bosim",
+      "ru": "Давление в груди",
+      "en": "Chest pressure"
+    },
+    "sourceCase": "case-cardio-01"
+  },
+  {
+    "id": "cardio-af",
+    "categoryId": "cardio",
+    "diseaseNames": {
+      "uz": "Bo‘lmachalar fibrillyatsiyasi",
+      "ru": "Фибрилляция предсердий",
+      "en": "Atrial fibrillation"
+    },
+    "title": {
+      "uz": "Yurakning notekis urishi",
+      "ru": "Перебои в работе сердца",
+      "en": "Irregular heartbeat"
+    },
+    "patientName": "Dilbar",
+    "age": 65,
+    "sex": "F",
+    "history": "Palpitations since yesterday, new exertional breathlessness; irregular pulse with no syncope.",
+    "background": "Hypertension; takes amlodipine regularly.",
+    "vitals": "BP 134/82 · HR 112 · SpO₂ 97%",
+    "criteria": [
+      "Onset of palpitations",
+      "exertional tolerance",
+      "stroke symptoms"
+    ],
+    "onset": "Yesterday morning, while making breakfast.",
+    "features": "Feels fluttering without chest pain or fainting.",
+    "medications": "Amlodipine is the only regular medicine recalled.",
+    "social": "Retired teacher; no recent increase in caffeine.",
+    "family": "No known family history of early stroke."
+  },
+  {
+    "id": "cardio-hf",
+    "categoryId": "cardio",
+    "diseaseNames": {
+      "uz": "Yurak yetishmovchiligi",
+      "ru": "Сердечная недостаточность",
+      "en": "Heart failure"
+    },
+    "title": {
+      "uz": "Yotganda hansirash",
+      "ru": "Одышка лёжа",
+      "en": "Breathlessness when lying down"
+    },
+    "patientName": "Nabi",
+    "age": 68,
+    "sex": "M",
+    "history": "Three weeks of increasing orthopnea; both ankles swell by evening and shoes feel tight.",
+    "background": "Previous myocardial infarction; reports missing several doses of usual medication.",
+    "vitals": "BP 148/86 · HR 98 · SpO₂ 94%",
+    "criteria": [
+      "Orthopnea",
+      "peripheral edema",
+      "previous heart disease"
+    ],
+    "onset": "Swelling first noticed three weeks ago.",
+    "features": "Now needs three pillows to sleep; no fever.",
+    "medications": "Prescribed a diuretic, but missed several doses while travelling.",
+    "social": "Former smoker, lives upstairs and now stops to rest.",
+    "family": "An older brother has had a heart attack."
+  },
+  {
+    "id": "cardio-angina",
+    "categoryId": "cardio",
+    "diseaseNames": {
+      "uz": "Barqaror stenokardiya",
+      "ru": "Стабильная стенокардия",
+      "en": "Stable angina"
+    },
+    "title": {
+      "uz": "Zinada ko‘krak siqilishi",
+      "ru": "Сдавление в груди на лестнице",
+      "en": "Chest tightness on stairs"
+    },
+    "patientName": "Sobir",
+    "age": 58,
+    "sex": "M",
+    "history": "Similar tightness climbing two flights for three months, resolves within five minutes of resting; no pain at rest or recent increase.",
+    "background": "High cholesterol; former smoker.",
+    "vitals": "BP 142/88 · HR 78 · SpO₂ 98%",
+    "criteria": [
+      "Exertional trigger",
+      "recovery with rest",
+      "symptoms at rest"
+    ],
+    "onset": "First episode three months ago; threshold has been similar.",
+    "features": "Pressure behind the breastbone with uphill walking, gone after resting.",
+    "medications": "Takes a prescribed cholesterol-lowering tablet.",
+    "social": "Quit smoking five years ago; normally walks to work.",
+    "family": "Father had coronary disease in his sixties."
+  },
+  {
+    "id": "cardio-htn",
+    "categoryId": "cardio",
+    "diseaseNames": {
+      "uz": "Arterial gipertenziya",
+      "ru": "Артериальная гипертензия",
+      "en": "Hypertension"
+    },
+    "title": {
+      "uz": "Qon bosimi yuqori chiqdi",
+      "ru": "Повышенные показатели давления",
+      "en": "Repeated high blood pressure"
+    },
+    "patientName": "Gavhar",
+    "age": 51,
+    "sex": "F",
+    "history": "High home readings over six weeks on several different days; feels well, no chest pain or acute visual symptoms.",
+    "background": "Mother had hypertension; uses an upper-arm monitor.",
+    "vitals": "BP 158/96 · HR 74 · SpO₂ 99%",
+    "criteria": [
+      "Repeat measurement",
+      "measurement technique",
+      "symptoms of organ injury"
+    ],
+    "onset": "Several elevated readings over the last six weeks.",
+    "features": "No headache, focal weakness or shortness of breath.",
+    "medications": "No regular blood-pressure medicine yet.",
+    "social": "Desk-based work; sometimes measures immediately after climbing stairs.",
+    "family": "Mother has longstanding hypertension."
+  },
+  {
+    "id": "digestive-appendix",
+    "categoryId": "digestive",
+    "diseaseNames": {
+      "uz": "O‘tkir appenditsit",
+      "ru": "Острый аппендицит",
+      "en": "Acute appendicitis"
+    },
+    "title": {
+      "uz": "Qorinning o‘ng pastida og‘riq",
+      "ru": "Боль справа внизу живота",
+      "en": "Right lower abdominal pain"
+    },
+    "sourceCase": "case-surg-02"
+  },
+  {
+    "id": "digestive-ulcer",
+    "categoryId": "digestive",
+    "diseaseNames": {
+      "uz": "Duodenal yara",
+      "ru": "Язва двенадцатиперстной кишки",
+      "en": "Duodenal ulcer"
+    },
+    "title": {
+      "uz": "Qorin yuqorisida achishish",
+      "ru": "Жжение в верхней части живота",
+      "en": "Burning upper abdominal pain"
+    },
+    "sourceCase": "case-gastro-04"
+  },
+  {
+    "id": "digestive-gerd",
+    "categoryId": "digestive",
+    "diseaseNames": {
+      "uz": "Gastroezofageal reflyuks",
+      "ru": "Гастроэзофагеальная рефлюксная болезнь",
+      "en": "Gastroesophageal reflux disease"
+    },
+    "title": {
+      "uz": "Ovqatdan keyin jig‘ildon qaynashi",
+      "ru": "Изжога после еды",
+      "en": "Heartburn after meals"
+    },
+    "patientName": "Madina",
+    "age": 37,
+    "sex": "F",
+    "history": "Two months of burning after late meals, worse when lying flat; sour taste, no swallowing difficulty, bleeding or exertional pain.",
+    "background": "No previous gastrointestinal surgery; symptoms after large evening meals.",
+    "vitals": "BP 122/76 · HR 76 · T 36.6 °C",
+    "criteria": [
+      "Posture",
+      "relationship to meals",
+      "swallowing difficulty"
+    ],
+    "onset": "Began two months ago after late evening meals.",
+    "features": "Burning behind the breastbone with sour regurgitation; no painful swallowing.",
+    "medications": "Occasionally uses an over-the-counter antacid.",
+    "social": "Often eats late after an evening shift.",
+    "family": "No known family history of upper gastrointestinal cancer."
+  },
+  {
+    "id": "digestive-biliary",
+    "categoryId": "digestive",
+    "diseaseNames": {
+      "uz": "O‘t-tosh kasalligi",
+      "ru": "Желчнокаменная болезнь",
+      "en": "Symptomatic gallstones"
+    },
+    "title": {
+      "uz": "O‘ng qovurg‘a ostida og‘riq",
+      "ru": "Боль под правыми рёбрами",
+      "en": "Right upper abdominal pain"
+    },
+    "patientName": "Feruza",
+    "age": 45,
+    "sex": "F",
+    "history": "Three episodes after rich meals over four weeks, pain lasts one hour and settles; mild nausea, no fever or jaundice.",
+    "background": "No abdominal surgery; no current regular medicines.",
+    "vitals": "BP 128/78 · HR 82 · T 36.7 °C",
+    "criteria": [
+      "Pain duration",
+      "jaundice",
+      "associated fever"
+    ],
+    "onset": "First attack four weeks ago; three episodes in total.",
+    "features": "Steady right subcostal pain, sometimes to the back, with nausea.",
+    "medications": "No regular medicines.",
+    "social": "Episodes followed larger, richer meals.",
+    "family": "One sister has had gallstones."
+  },
+  {
+    "id": "digestive-ibs",
+    "categoryId": "digestive",
+    "diseaseNames": {
+      "uz": "Ta’sirlangan ichak sindromi",
+      "ru": "Синдром раздражённого кишечника",
+      "en": "Irritable bowel syndrome"
+    },
+    "title": {
+      "uz": "Qorin dam bo‘lishi va spazm",
+      "ru": "Вздутие и спазмы живота",
+      "en": "Abdominal bloating and cramps"
+    },
+    "patientName": "Aziza",
+    "age": 28,
+    "sex": "F",
+    "history": "Crampy lower abdominal pain several days a week over eight months; related to defecation and changes in stool form. No bleeding, fever, nocturnal symptoms or weight loss.",
+    "background": "Stress worsens symptoms; sister has similar complaints.",
+    "vitals": "BP 116/74 · HR 72 · T 36.5 °C",
+    "criteria": [
+      "Association with defecation",
+      "stool pattern",
+      "alarm features"
+    ],
+    "onset": "Symptoms started eight months ago.",
+    "features": "Pain tends to improve after a bowel movement; stool consistency varies.",
+    "medications": "No laxatives or regular medicines.",
+    "social": "Abdominal discomfort worsens in stressful weeks.",
+    "family": "No family history of colorectal cancer or inflammatory bowel disease."
+  },
+  {
+    "id": "resp-pneumonia",
+    "categoryId": "resp",
+    "diseaseNames": {
+      "uz": "Jamoada orttirilgan pnevmoniya",
+      "ru": "Внебольничная пневмония",
+      "en": "Community-acquired pneumonia"
+    },
+    "title": {
+      "uz": "Yo‘tal va isitma",
+      "ru": "Кашель и лихорадка",
+      "en": "Cough and fever"
+    },
+    "sourceCase": "case-pulmo-03"
+  },
+  {
+    "id": "resp-bronchitis",
+    "categoryId": "resp",
+    "diseaseNames": {
+      "uz": "Bolalarda xirillashli bronxit",
+      "ru": "Бронхит со свистящим дыханием у ребёнка",
+      "en": "Childhood bronchitis with wheeze"
+    },
+    "title": {
+      "uz": "Bolada xirillash",
+      "ru": "Свистящее дыхание у ребёнка",
+      "en": "Wheezing in a child"
+    },
+    "sourceCase": "case-pedia-06"
+  },
+  {
+    "id": "resp-asthma",
+    "categoryId": "resp",
+    "diseaseNames": {
+      "uz": "Bronxial astma",
+      "ru": "Бронхиальная астма",
+      "en": "Asthma"
+    },
+    "title": {
+      "uz": "Tunda xirillash",
+      "ru": "Свистящее дыхание ночью",
+      "en": "Wheezing at night"
+    },
+    "patientName": "Nozima",
+    "age": 22,
+    "sex": "F",
+    "history": "Six months of variable nighttime wheeze and cough, worse after running or exposure to dust; feels well between episodes.",
+    "background": "Childhood eczema; mother has asthma.",
+    "vitals": "BP 114/70 · HR 86 · SpO₂ 97%",
+    "criteria": [
+      "Variability",
+      "triggers",
+      "functional limitation"
+    ],
+    "onset": "Symptoms first appeared about six months ago.",
+    "features": "Episodic chest tightness after running or dusty exposure.",
+    "medications": "Has not yet been prescribed a maintenance inhaler.",
+    "social": "Dust exposure while cleaning at home.",
+    "family": "Mother has asthma."
+  },
+  {
+    "id": "resp-copd",
+    "categoryId": "resp",
+    "diseaseNames": {
+      "uz": "Surunkali obstruktiv o‘pka kasalligi",
+      "ru": "Хроническая обструктивная болезнь лёгких",
+      "en": "Chronic obstructive pulmonary disease"
+    },
+    "title": {
+      "uz": "Harakatda hansirash",
+      "ru": "Одышка при нагрузке",
+      "en": "Exertional breathlessness"
+    },
+    "patientName": "Komil",
+    "age": 61,
+    "sex": "M",
+    "history": "Two years of daily productive morning cough and slowly worsening exercise tolerance; no sudden deterioration or fever.",
+    "background": "Long smoking history; worked on construction sites.",
+    "vitals": "BP 132/82 · HR 84 · SpO₂ 94%",
+    "criteria": [
+      "Exposure history",
+      "baseline activity",
+      "exacerbations"
+    ],
+    "onset": "Gradual change over two years.",
+    "features": "Morning sputum and slowly declining exercise capacity.",
+    "medications": "Does not use a regular inhaler.",
+    "social": "Long smoking and occupational dust exposure.",
+    "family": "No known early-onset lung disease in the family."
+  },
+  {
+    "id": "resp-rhinitis",
+    "categoryId": "resp",
+    "diseaseNames": {
+      "uz": "Allergik rinit",
+      "ru": "Аллергический ринит",
+      "en": "Allergic rhinitis"
+    },
+    "title": {
+      "uz": "Burun qichishishi va aksirish",
+      "ru": "Зуд в носу и чихание",
+      "en": "Itchy nose and sneezing"
+    },
+    "patientName": "Sabina",
+    "age": 24,
+    "sex": "F",
+    "history": "Recurrent spring sneezing, clear nasal discharge and itchy eyes for three weeks, worse outdoors; no fever.",
+    "background": "Similar symptoms last spring; father has hay fever.",
+    "vitals": "BP 110/70 · HR 72 · T 36.4 °C",
+    "criteria": [
+      "Seasonal pattern",
+      "exposures",
+      "associated eye symptoms"
+    ],
+    "onset": "Begins in spring; this episode started three weeks ago.",
+    "features": "Itching, sneezing and clear discharge; no fever.",
+    "medications": "Occasional over-the-counter antihistamine.",
+    "social": "Worse in the park and when windows are open.",
+    "family": "Father has seasonal hay fever."
+  },
+  {
+    "id": "urinary-cystitis",
+    "categoryId": "urinary",
+    "diseaseNames": {
+      "uz": "O‘tkir sistit",
+      "ru": "Острый цистит",
+      "en": "Acute cystitis"
+    },
+    "title": {
+      "uz": "Siyganda achishish",
+      "ru": "Жжение при мочеиспускании",
+      "en": "Burning with urination"
+    },
+    "patientName": "Malika",
+    "age": 26,
+    "sex": "F",
+    "history": "Two days of dysuria, frequency and urgency; no flank pain, fever, vaginal discharge or vomiting.",
+    "background": "No previous kidney disease; pregnancy denied when asked.",
+    "vitals": "BP 112/72 · HR 78 · T 36.8 °C",
+    "criteria": [
+      "Urinary symptoms",
+      "flank pain and fever",
+      "pregnancy possibility"
+    ],
+    "onset": "Started two days ago.",
+    "features": "Burning near the end of urination and frequent small voids.",
+    "medications": "No recent antibiotics or regular medicines.",
+    "social": "Usually drinks little water at work.",
+    "family": "No known family history of kidney disease."
+  },
+  {
+    "id": "urinary-pyelo",
+    "categoryId": "urinary",
+    "diseaseNames": {
+      "uz": "O‘tkir pielonefrit",
+      "ru": "Острый пиелонефрит",
+      "en": "Acute pyelonephritis"
+    },
+    "title": {
+      "uz": "Isitma va bel og‘rig‘i",
+      "ru": "Лихорадка и боль в боку",
+      "en": "Fever and flank pain"
+    },
+    "patientName": "Sevara",
+    "age": 32,
+    "sex": "F",
+    "history": "Two days of dysuria followed by right flank pain, chills, fever and nausea.",
+    "background": "Had a urinary infection last year; no known stones.",
+    "vitals": "BP 112/70 · HR 103 · T 38.8 °C",
+    "criteria": [
+      "Systemic symptoms",
+      "flank tenderness",
+      "urinary history"
+    ],
+    "onset": "Dysuria began two days ago and fever developed yesterday.",
+    "features": "Constant right flank ache with chills and nausea.",
+    "medications": "No antibiotics taken for this episode.",
+    "social": "Feels more tired than usual but can describe symptoms clearly.",
+    "family": "No reported recurrent stone disease in the family."
+  },
+  {
+    "id": "urinary-stone",
+    "categoryId": "urinary",
+    "diseaseNames": {
+      "uz": "Buyrak tosh kasalligi",
+      "ru": "Мочекаменная болезнь",
+      "en": "Urinary tract stone"
+    },
+    "title": {
+      "uz": "To‘lqinsimon yonbosh og‘rig‘i",
+      "ru": "Приступообразная боль в боку",
+      "en": "Colicky flank pain"
+    },
+    "patientName": "Anvar",
+    "age": 42,
+    "sex": "M",
+    "history": "Six hours of severe waves of flank pain radiating to the groin; pink urine, restless, no fever.",
+    "background": "Previous renal stone; low fluid intake on recent outdoor workdays.",
+    "vitals": "BP 148/86 · HR 94 · T 36.8 °C",
+    "criteria": [
+      "Radiation",
+      "hematuria",
+      "infection or obstruction"
+    ],
+    "onset": "Sudden onset six hours ago.",
+    "features": "Severe waves of pain from flank toward groin; cannot get comfortable.",
+    "medications": "No regular medicines.",
+    "social": "Several recent hot outdoor workdays with little water intake.",
+    "family": "Father also had kidney stones."
+  },
+  {
+    "id": "urinary-bph",
+    "categoryId": "urinary",
+    "diseaseNames": {
+      "uz": "Prostataning yaxshi sifatli giperplaziyasi",
+      "ru": "Доброкачественная гиперплазия простаты",
+      "en": "Benign prostatic hyperplasia"
+    },
+    "title": {
+      "uz": "Siydik oqimining sustligi",
+      "ru": "Слабая струя мочи",
+      "en": "Weak urinary stream"
+    },
+    "patientName": "Sodiq",
+    "age": 71,
+    "sex": "M",
+    "history": "A year of gradually weaker urinary stream, hesitancy and nocturia; still passes urine and reports no visible blood.",
+    "background": "No prior prostate surgery; no recent change in medication.",
+    "vitals": "BP 136/80 · HR 74 · T 36.6 °C",
+    "criteria": [
+      "Obstructive symptoms",
+      "retention",
+      "hematuria"
+    ],
+    "onset": "Gradual onset over the past year.",
+    "features": "Nocturia three times nightly and interrupted, weak stream.",
+    "medications": "No recent new medication or cold remedies.",
+    "social": "Sleep is interrupted by trips to the bathroom.",
+    "family": "No known prostate cancer in close relatives."
+  },
+  {
+    "id": "urinary-ckd",
+    "categoryId": "urinary",
+    "diseaseNames": {
+      "uz": "Surunkali buyrak kasalligi",
+      "ru": "Хроническая болезнь почек",
+      "en": "Chronic kidney disease"
+    },
+    "title": {
+      "uz": "Charchoq va oyoq shishi",
+      "ru": "Утомляемость и отёки ног",
+      "en": "Fatigue and ankle swelling"
+    },
+    "patientName": "Zulxumor",
+    "age": 59,
+    "sex": "F",
+    "history": "Several months of tiredness and ankle edema; repeated routine tests months apart showed reduced kidney function.",
+    "background": "Longstanding diabetes and hypertension; takes prescribed blood pressure treatment.",
+    "vitals": "BP 155/88 · HR 82 · T 36.6 °C",
+    "criteria": [
+      "Duration of kidney dysfunction",
+      "risk factors",
+      "medication history"
+    ],
+    "onset": "Fatigue and swelling have increased over months.",
+    "features": "Both ankles swell, worse by evening. No fever or painful urination.",
+    "medications": "Takes prescribed medicines for hypertension and diabetes.",
+    "social": "Checks glucose inconsistently; no regular over-the-counter painkiller use.",
+    "family": "Mother had type 2 diabetes."
+  },
+  {
+    "id": "neuro-migraine",
+    "categoryId": "neuro",
+    "diseaseNames": {
+      "uz": "Aurali migren",
+      "ru": "Мигрень с аурой",
+      "en": "Migraine with aura"
+    },
+    "title": {
+      "uz": "Bir tomonlama bosh og‘rig‘i",
+      "ru": "Односторонняя головная боль",
+      "en": "One-sided headache"
+    },
+    "sourceCase": "case-neuro-05"
+  },
+  {
+    "id": "neuro-tension",
+    "categoryId": "neuro",
+    "diseaseNames": {
+      "uz": "Taranglik tipidagi bosh og‘rig‘i",
+      "ru": "Головная боль напряжения",
+      "en": "Tension-type headache"
+    },
+    "title": {
+      "uz": "Boshni siquvchi og‘riq",
+      "ru": "Сдавливающая головная боль",
+      "en": "Band-like headache"
+    },
+    "patientName": "Sardor",
+    "age": 33,
+    "sex": "M",
+    "history": "Recurrent bilateral pressure for three months after desk work, mild to moderate, no vomiting, aura or acute neurologic changes.",
+    "background": "Irregular sleep during busy weeks.",
+    "vitals": "BP 122/78 · HR 74 · T 36.6 °C",
+    "criteria": [
+      "Pain character",
+      "activity relationship",
+      "focal symptoms"
+    ],
+    "onset": "Several times a month for three months.",
+    "features": "Bilateral pressure, without nausea or visual aura.",
+    "medications": "Occasional simple analgesic; no daily analgesic use.",
+    "social": "Works long hours at a screen and sometimes sleeps poorly.",
+    "family": "No known family history of early stroke."
+  },
+  {
+    "id": "neuro-epilepsy",
+    "categoryId": "neuro",
+    "diseaseNames": {
+      "uz": "Epilepsiya",
+      "ru": "Эпилепсия",
+      "en": "Epilepsy"
+    },
+    "title": {
+      "uz": "Takroriy tirishish xurujlari",
+      "ru": "Повторные судорожные приступы",
+      "en": "Recurrent convulsive episodes"
+    },
+    "patientName": "Abror",
+    "age": 27,
+    "sex": "M",
+    "history": "Second witnessed unprovoked convulsion in six months. Brief confusion after the most recent episode yesterday; remembers little, now back to baseline.",
+    "background": "Brother witnessed both episodes; no recent fever or drug withdrawal.",
+    "vitals": "BP 122/76 · HR 78 · T 36.6 °C",
+    "criteria": [
+      "Witness account",
+      "duration and recovery",
+      "reversible triggers"
+    ],
+    "onset": "One episode six months ago and another yesterday.",
+    "features": "Witness saw loss of awareness and generalized shaking followed by brief confusion.",
+    "medications": "No regular antiseizure treatment yet.",
+    "social": "No recent recreational drugs or alcohol withdrawal.",
+    "family": "No known family history of seizures."
+  },
+  {
+    "id": "neuro-bppv",
+    "categoryId": "neuro",
+    "diseaseNames": {
+      "uz": "Yaxshi sifatli paroksizmal pozitsion vertigo",
+      "ru": "Доброкачественное пароксизмальное позиционное головокружение",
+      "en": "Benign paroxysmal positional vertigo"
+    },
+    "title": {
+      "uz": "Bosh burilganda aylanish",
+      "ru": "Головокружение при повороте головы",
+      "en": "Vertigo on turning the head"
+    },
+    "patientName": "Lobar",
+    "age": 56,
+    "sex": "F",
+    "history": "Brief spinning lasting under a minute when rolling in bed for one week; no weakness, double vision, headache or hearing change.",
+    "background": "Recently recovered from a minor upper respiratory illness.",
+    "vitals": "BP 128/80 · HR 76 · T 36.5 °C",
+    "criteria": [
+      "Position trigger",
+      "duration",
+      "neurological signs"
+    ],
+    "onset": "Started one week ago when rolling in bed.",
+    "features": "Short bursts of spinning, without hearing change or limb weakness.",
+    "medications": "No new medication.",
+    "social": "Avoids turning quickly because it brings on symptoms.",
+    "family": "No relevant family history recalled."
+  },
+  {
+    "id": "neuro-neuropathy",
+    "categoryId": "neuro",
+    "diseaseNames": {
+      "uz": "Diabetik polineyropatiya",
+      "ru": "Диабетическая полинейропатия",
+      "en": "Diabetic peripheral neuropathy"
+    },
+    "title": {
+      "uz": "Oyoq panjalarida uvishish",
+      "ru": "Онемение обеих стоп",
+      "en": "Numbness in both feet"
+    },
+    "patientName": "Olim",
+    "age": 60,
+    "sex": "M",
+    "history": "Gradual bilateral burning and reduced sensation in both feet over nine months; worse at night, no acute weakness.",
+    "background": "Type 2 diabetes for twelve years; occasionally misses diabetes follow-up.",
+    "vitals": "BP 142/84 · HR 80 · T 36.6 °C",
+    "criteria": [
+      "Distribution",
+      "foot safety",
+      "diabetes control"
+    ],
+    "onset": "Slowly progressive over nine months.",
+    "features": "Symmetric burning, tingling and reduced sensation from the toes upwards.",
+    "medications": "Takes prescribed diabetes medicine inconsistently.",
+    "social": "Rarely checks feet at home and has missed some diabetes appointments.",
+    "family": "Mother also has type 2 diabetes."
+  },
+  {
+    "id": "blood-iron",
+    "categoryId": "blood",
+    "diseaseNames": {
+      "uz": "Temir tanqisligi anemiyasi",
+      "ru": "Железодефицитная анемия",
+      "en": "Iron-deficiency anemia"
+    },
+    "title": {
+      "uz": "Holsizlik va tez charchash",
+      "ru": "Слабость и утомляемость",
+      "en": "Fatigue and weakness"
+    },
+    "patientName": "Munisa",
+    "age": 34,
+    "sex": "F",
+    "history": "Months of worsening fatigue and exertional breathlessness with heavy menstrual periods; no visible gastrointestinal bleeding.",
+    "background": "Reports ice craving and previous iron deficiency.",
+    "vitals": "BP 108/68 · HR 96 · T 36.5 °C",
+    "criteria": [
+      "Blood loss",
+      "diet",
+      "exercise tolerance"
+    ],
+    "onset": "Gradual onset over several months.",
+    "features": "Breathless climbing stairs with increasingly heavy periods.",
+    "medications": "Not currently taking iron or an anticoagulant.",
+    "social": "Chews ice most days; no major change in diet.",
+    "family": "No known inherited bleeding condition."
+  },
+  {
+    "id": "blood-b12",
+    "categoryId": "blood",
+    "diseaseNames": {
+      "uz": "B12 vitamini tanqisligi anemiyasi",
+      "ru": "В12-дефицитная анемия",
+      "en": "Vitamin B12 deficiency anemia"
+    },
+    "title": {
+      "uz": "Charchoq va barmoqlarda uvishish",
+      "ru": "Усталость и покалывание в пальцах",
+      "en": "Fatigue and tingling"
+    },
+    "patientName": "Ravshan",
+    "age": 49,
+    "sex": "M",
+    "history": "Four months of fatigue with symmetric tingling in feet and mild unsteadiness; no recent blood loss.",
+    "background": "Has followed a strict vegan diet for years without supplementation.",
+    "vitals": "BP 120/76 · HR 88 · T 36.6 °C",
+    "criteria": [
+      "Neurologic symptoms",
+      "diet",
+      "malabsorption risks"
+    ],
+    "onset": "Tiredness started four months ago and tingling followed.",
+    "features": "Bilateral foot tingling with mild unsteadiness.",
+    "medications": "No B12 supplements.",
+    "social": "Strict vegan diet for several years.",
+    "family": "No known hereditary anemia."
+  },
+  {
+    "id": "blood-folate",
+    "categoryId": "blood",
+    "diseaseNames": {
+      "uz": "Folat tanqisligi anemiyasi",
+      "ru": "Фолиеводефицитная анемия",
+      "en": "Folate deficiency anemia"
+    },
+    "title": {
+      "uz": "Holsizlik va til achishishi",
+      "ru": "Слабость и боль в языке",
+      "en": "Weakness and sore tongue"
+    },
+    "patientName": "Umar",
+    "age": 48,
+    "sex": "M",
+    "history": "Three months of gradual fatigue and a sore tongue; no numbness, gait changes, fever or bleeding.",
+    "background": "Very limited diet for several months; regular heavy alcohol use.",
+    "vitals": "BP 118/72 · HR 90 · T 36.5 °C",
+    "criteria": [
+      "Diet",
+      "alcohol intake",
+      "neurologic differential"
+    ],
+    "onset": "Progressive fatigue over three months.",
+    "features": "Sore tongue but no tingling or unsteady gait.",
+    "medications": "No vitamin supplements.",
+    "social": "Limited dietary variety and regular heavy alcohol use.",
+    "family": "No family history of anemia recalled."
+  },
+  {
+    "id": "blood-itp",
+    "categoryId": "blood",
+    "diseaseNames": {
+      "uz": "Immun trombotsitopeniya",
+      "ru": "Иммунная тромбоцитопения",
+      "en": "Immune thrombocytopenia"
+    },
+    "title": {
+      "uz": "Ko‘karishlar va mayda toshmalar",
+      "ru": "Синяки и точечная сыпь",
+      "en": "Bruising and pinpoint spots"
+    },
+    "patientName": "Mavluda",
+    "age": 28,
+    "sex": "F",
+    "history": "Two weeks of spontaneous bruising and pinpoint purple spots on shins, occasional gum bleeding; no current major bleeding.",
+    "background": "Viral illness three weeks ago; no regular medicines or heparin exposure.",
+    "vitals": "BP 118/76 · HR 82 · T 36.7 °C",
+    "criteria": [
+      "Bleeding severity",
+      "medications",
+      "recent infection"
+    ],
+    "onset": "First noticed bruises two weeks ago after recovering from a viral illness.",
+    "features": "Flat pinpoint spots on the shins and occasional gum bleeding.",
+    "medications": "No regular medicines, recent heparin or new supplements.",
+    "social": "No trauma to explain the bruises.",
+    "family": "No known familial bleeding tendency."
+  },
+  {
+    "id": "blood-thal",
+    "categoryId": "blood",
+    "diseaseNames": {
+      "uz": "Beta-talassemiya tashuvchiligi",
+      "ru": "Носительство бета-талассемии",
+      "en": "Beta-thalassemia trait"
+    },
+    "title": {
+      "uz": "Takroriy yengil anemiya",
+      "ru": "Стойкая лёгкая анемия",
+      "en": "Longstanding mild anemia"
+    },
+    "patientName": "Laylo",
+    "age": 26,
+    "sex": "F",
+    "history": "Mild anemia found again on a routine examination; similar findings since adolescence. No active bleeding or exertional impairment.",
+    "background": "Father reports lifelong small red blood cells; no transfusions.",
+    "vitals": "BP 112/70 · HR 72 · T 36.6 °C",
+    "criteria": [
+      "Family history",
+      "prior blood counts",
+      "iron studies"
+    ],
+    "onset": "Abnormal counts first noticed in adolescence.",
+    "features": "Feels well apart from mild intermittent fatigue.",
+    "medications": "No iron treatment currently.",
+    "social": "Has never required a transfusion.",
+    "family": "Father reports lifelong microcytosis."
+  },
+  {
+    "id": "skin-eczema",
+    "categoryId": "skin",
+    "diseaseNames": {
+      "uz": "Atopik dermatit",
+      "ru": "Атопический дерматит",
+      "en": "Atopic dermatitis"
+    },
+    "title": {
+      "uz": "Bukilmalarda qichishuvchi toshma",
+      "ru": "Зудящая сыпь в сгибах",
+      "en": "Itchy flexural rash"
+    },
+    "patientName": "Dildora",
+    "age": 20,
+    "sex": "F",
+    "history": "Relapsing itchy dry patches in elbow folds since childhood, worse over the last month after switching soap.",
+    "background": "History of hay fever; sister has eczema.",
+    "vitals": "BP 110/70 · HR 72 · T 36.5 °C",
+    "criteria": [
+      "Distribution",
+      "itch",
+      "triggers"
+    ],
+    "onset": "Recurrent since childhood; flare began one month ago.",
+    "features": "Itching is worse at night; flexural skin feels dry.",
+    "medications": "Uses moisturizer intermittently.",
+    "social": "Changed soap before the flare.",
+    "family": "Sister has eczema."
+  },
+  {
+    "id": "skin-psoriasis",
+    "categoryId": "skin",
+    "diseaseNames": {
+      "uz": "Psoriaz",
+      "ru": "Псориаз",
+      "en": "Psoriasis"
+    },
+    "title": {
+      "uz": "Tirsakda tangachali dog‘lar",
+      "ru": "Шелушащиеся бляшки на локтях",
+      "en": "Scaly patches on elbows"
+    },
+    "patientName": "Javlon",
+    "age": 36,
+    "sex": "M",
+    "history": "Several months of symmetric sharply demarcated scaly plaques on elbows and knees; sometimes scalp flakes, no fever.",
+    "background": "Father has similar skin disease; no joint pain when asked.",
+    "vitals": "BP 126/78 · HR 76 · T 36.6 °C",
+    "criteria": [
+      "Distribution",
+      "nails and joints",
+      "family history"
+    ],
+    "onset": "Progressively noticeable over several months.",
+    "features": "Thick scaly plaques on extensor surfaces; no joint pain.",
+    "medications": "No systemic therapy or regular medication.",
+    "social": "Occasional scalp flaking.",
+    "family": "Father has similar plaques."
+  },
+  {
+    "id": "skin-urticaria",
+    "categoryId": "skin",
+    "diseaseNames": {
+      "uz": "Eshakemi",
+      "ru": "Крапивница",
+      "en": "Urticaria"
+    },
+    "title": {
+      "uz": "Ko‘chib yuruvchi qichishuvchi toshma",
+      "ru": "Мигрирующие зудящие волдыри",
+      "en": "Transient itchy wheals"
+    },
+    "patientName": "Kamola",
+    "age": 30,
+    "sex": "F",
+    "history": "Two days of raised itchy wheals appearing in different areas; each fades within hours. No lip swelling, wheezing or faintness.",
+    "background": "Recently recovered from a cold; no new daily medication.",
+    "vitals": "BP 116/74 · HR 78 · SpO₂ 99%",
+    "criteria": [
+      "Duration of individual lesions",
+      "airway symptoms",
+      "exposures"
+    ],
+    "onset": "Suddenly started two days ago.",
+    "features": "Lesions itch, disappear within hours and reappear elsewhere; no facial swelling.",
+    "medications": "No new medication or regular supplements.",
+    "social": "Recently had a cold.",
+    "family": "No known family history of angioedema."
+  },
+  {
+    "id": "skin-acne",
+    "categoryId": "skin",
+    "diseaseNames": {
+      "uz": "Husnbuzar",
+      "ru": "Угревая болезнь",
+      "en": "Acne vulgaris"
+    },
+    "title": {
+      "uz": "Yuzda yallig‘langan toshmalar",
+      "ru": "Воспалительные высыпания на лице",
+      "en": "Inflamed facial spots"
+    },
+    "patientName": "Said",
+    "age": 19,
+    "sex": "M",
+    "history": "For one year comedones and inflamed papules on forehead, cheeks and upper back; several tender lesions, no fever.",
+    "background": "No topical steroid or androgen use; affects confidence at school.",
+    "vitals": "BP 116/72 · HR 74 · T 36.6 °C",
+    "criteria": [
+      "Lesion types",
+      "scarring",
+      "psychosocial impact"
+    ],
+    "onset": "About one year; worse over the last three months.",
+    "features": "Blackheads and inflamed papules on face and upper back.",
+    "medications": "No steroid cream, anabolic steroids or current prescription acne treatment.",
+    "social": "Feels self-conscious in class.",
+    "family": "A sibling had acne in adolescence."
+  },
+  {
+    "id": "skin-syphilis",
+    "categoryId": "skin",
+    "diseaseNames": {
+      "uz": "Birlamchi sifilis",
+      "ru": "Первичный сифилис",
+      "en": "Primary syphilis"
+    },
+    "title": {
+      "uz": "Og‘riqsiz yara",
+      "ru": "Безболезненная язва",
+      "en": "Painless ulcer"
+    },
+    "patientName": "Islom",
+    "age": 31,
+    "sex": "M",
+    "history": "A solitary painless genital ulcer noticed one week ago and enlarged groin nodes; no rash or fever.",
+    "background": "New sexual partner six weeks ago. Gives history confidentially when sensitively asked.",
+    "vitals": "BP 122/78 · HR 76 · T 36.7 °C",
+    "criteria": [
+      "Sexual history",
+      "examination with consent",
+      "appropriate testing"
+    ],
+    "onset": "Noticed one week ago.",
+    "features": "Painless genital ulcer; no generalized rash or fever.",
+    "medications": "No antibiotics taken recently.",
+    "social": "New sexual partner about six weeks ago; discusses privately.",
+    "family": "No relevant family history recalled."
+  }
+]

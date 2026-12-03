@@ -1,0 +1,24 @@
+{
+  "name": "ws",
+  "version": "8.23.1",
+  "description": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js",
+  "license": "MIT",
+  "author": "Einar Otto Stangvik <einaros@gmail.com> (http://2x.io)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/websockets/ws.git"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "browser": "./browser.js",
+      "import": "./wrapper.mjs",
+      "require": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "browser": "browser.js"
+}
